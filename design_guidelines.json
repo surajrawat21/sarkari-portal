@@ -1,0 +1,136 @@
+{
+  "design_system": {
+    "identity": {
+      "name": "SarkariPortal E1",
+      "archetype": "The Performance Pro (Swiss Style)",
+      "core_values": ["Authority", "Speed", "Clarity", "Trust"],
+      "vibe": "Bloomberg Terminal meets Modern News Aggregator. Dense data, beautiful typography, zero clutter."
+    },
+    "typography": {
+      "font_family": {
+        "headings": "Oswald, sans-serif",
+        "body": "Inter, sans-serif",
+        "mono": "JetBrains Mono, monospace"
+      },
+      "scale": {
+        "h1": "text-4xl md:text-6xl font-bold tracking-tight uppercase",
+        "h2": "text-3xl md:text-4xl font-semibold tracking-tight uppercase",
+        "h3": "text-xl md:text-2xl font-medium tracking-normal",
+        "body": "text-base leading-relaxed text-slate-600",
+        "caption": "text-xs font-medium tracking-wider uppercase text-slate-500"
+      },
+      "rules": [
+        "Use Oswald for ALL headings (h1-h3). It gives the 'Official Notice' feel.",
+        "Use Inter for all body text and dense data tables.",
+        "Headings must be uppercase in Hero and Section titles for impact.",
+        "Never use 'Inter' for headings."
+      ]
+    },
+    "colors": {
+      "palette": {
+        "primary": {
+          "DEFAULT": "#0F172A",
+          "foreground": "#F8FAFC",
+          "description": "Deep Slate/Navy - Authority"
+        },
+        "secondary": {
+          "DEFAULT": "#F1F5F9",
+          "foreground": "#0F172A",
+          "description": "Light Slate - Backgrounds"
+        },
+        "accent": {
+          "DEFAULT": "#DC2626",
+          "foreground": "#FFFFFF",
+          "description": "Official Red - Deadlines, New, Alerts"
+        },
+        "success": {
+          "DEFAULT": "#16A34A",
+          "description": "Green - Active Jobs, Admit Cards Released"
+        },
+        "background": "#FFFFFF",
+        "surface": "#F8FAFC",
+        "border": "#E2E8F0"
+      },
+      "usage": [
+        "Primary (Navy) for Header, Footer, and Primary Buttons.",
+        "Accent (Red) for 'Apply Now', 'Last Date', and 'New' badges.",
+        "Background is strictly White (#FFFFFF) for content readability.",
+        "Surface (#F8FAFC) for sidebars and secondary sections.",
+        "NO Gradients. Flat, high-contrast colors only."
+      ]
+    },
+    "layout": {
+      "grid_system": {
+        "container": "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8",
+        "bento_grid": "grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-6",
+        "news_layout": "grid grid-cols-1 lg:grid-cols-12 gap-8"
+      },
+      "spacing": {
+        "section_padding": "py-16 md:py-24",
+        "card_padding": "p-6",
+        "element_gap": "gap-4"
+      },
+      "strategies": [
+        "Use 'Bento Grid' for the Home Page categories (Latest Jobs, Admit Card, Results).",
+        "Use 'News Layout' for the Hero Section: Left 8 cols for Featured/Latest, Right 4 cols for 'Quick Links/Marquee'.",
+        "Dense Lists: For job listings, use compact rows, not giant cards. Think 'Data Table' but beautiful."
+      ]
+    },
+    "components": {
+      "buttons": {
+        "primary": "bg-primary text-primary-foreground hover:bg-primary/90 h-10 px-6 rounded-md font-medium uppercase tracking-wide transition-all",
+        "secondary": "bg-secondary text-secondary-foreground hover:bg-secondary/80 h-10 px-6 rounded-md font-medium transition-all",
+        "outline": "border-2 border-primary text-primary hover:bg-primary hover:text-primary-foreground h-10 px-6 rounded-md font-medium transition-all",
+        "ghost": "hover:bg-slate-100 text-slate-700 h-10 px-4 rounded-md font-medium transition-all"
+      },
+      "cards": {
+        "base": "bg-white border border-slate-200 rounded-lg shadow-sm hover:shadow-md transition-shadow duration-200",
+        "interactive": "group relative overflow-hidden bg-white border border-slate-200 rounded-lg hover:border-primary/50 transition-all duration-300"
+      },
+      "badges": {
+        "new": "bg-red-100 text-red-700 text-xs font-bold px-2 py-0.5 rounded-full uppercase tracking-wider",
+        "tag": "bg-slate-100 text-slate-700 text-xs font-medium px-2.5 py-0.5 rounded-md"
+      },
+      "inputs": {
+        "base": "flex h-10 w-full rounded-md border border-slate-300 bg-white px-3 py-2 text-sm ring-offset-white file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-slate-500 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50"
+      }
+    },
+    "visual_enhancers": {
+      "shadows": "shadow-sm for cards, shadow-lg for dropdowns/modals. Keep it subtle.",
+      "borders": "1px solid slate-200. Sharp and crisp.",
+      "radius": "rounded-md (6px) or rounded-lg (8px). Avoid fully rounded 'pill' shapes for containers.",
+      "textures": "Use a very subtle 'noise' texture on the footer background if possible, otherwise flat matte."
+    },
+    "motion": {
+      "hover": "transform: translateY(-2px) on cards. Color shift on buttons.",
+      "entrance": "Fade in up (opacity: 0 -> 1, y: 20px -> 0px) with stagger for lists.",
+      "transition": "all 0.2s ease-out"
+    },
+    "assets": {
+      "images": {
+        "hero_bg": "https://images.unsplash.com/photo-1544456203-0af5a69f5789?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDN8MHwxfHNlYXJjaHwxfHxpbmRpYW4lMjBzdHVkZW50cyUyMHN0dWR5aW5nJTIwbGlicmFyeXxlbnwwfHx8fDE3NzA2NTA3OTJ8MA&ixlib=rb-4.1.0&q=85",
+        "govt_building": "https://images.unsplash.com/photo-1748334118478-d276d4c0a834?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDN8MHwxfHNlYXJjaHwyfHxpbmRpYW4lMjBzdHVkZW50cyUyMHN0dWR5aW5nJTIwbGlicmFyeXxlbnwwfHx8fDE3NzA2NTA3OTJ8MA&ixlib=rb-4.1.0&q=85",
+        "office_modern": "https://images.unsplash.com/photo-1766740606233-6573571caa6b?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NzR8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBvZmZpY2UlMjBidWlsZGluZyUyMGluZGlhJTIwZ292ZXJubWVudHxlbnwwfHx8fDE3NzA2NTA3OTR8MA&ixlib=rb-4.1.0&q=85"
+      },
+      "icons": "Use 'lucide-react' for all UI icons. Use 'Briefcase', 'FileText', 'Calendar', 'MapPin', 'Search', 'Bell' heavily."
+    },
+    "instructions_to_main_agent": [
+      "1. INSTALL FONTS: Add '@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap');' to index.css immediately.",
+      "2. UPDATE TAILWIND: Extend the font family in tailwind.config.js: { sans: ['Inter', 'sans-serif'], heading: ['Oswald', 'sans-serif'] }.",
+      "3. BUILD LAYOUT: Create a 'PublicLayout' (Header, Footer, Main) and 'AdminLayout' (Sidebar, Header, Dashboard).",
+      "4. HEADER: Must be sticky. White background. Logo on left (Text: SARKARI PORTAL in Oswald). Nav links center. 'Login' button right.",
+      "5. HERO SECTION: Do not use a full-screen image. Use a 'News Portal' style hero. A container with a 'Latest Updates' marquee at the top, then a grid of 'Featured Exams'.",
+      "6. JOB LISTS: Create a reusable 'JobCard' component. It should look like a ticket or a dense row. NOT a giant card with a big image. Content is king here.",
+      "7. ADMIN PANEL: Use a sidebar layout. Clean data tables using Shadcn Table component. No fancy widgets, just clear data.",
+      "8. SEARCH: Implement a big, prominent search bar in the Hero section. 'Search for jobs, exams, admit cards...'",
+      "9. ADSENSE PLACEHOLDERS: Leave specific 'div' slots with class 'bg-slate-100 border border-dashed border-slate-300 flex items-center justify-center text-slate-400 text-sm h-24 w-full my-4' labeled 'AdSpace'."
+    ],
+    "universal_guidelines": [
+      "Do not use gradients for backgrounds. Use flat colors.",
+      "Ensure all text has high contrast (Slate-600 or darker on white).",
+      "Use 'data-testid' on all interactive elements.",
+      "Mobile responsiveness is CRITICAL. Test grid collapses.",
+      "No 'Lorem Ipsum' in final output if possible. Use realistic data like 'SSC CGL 2024', 'UPSC Prelims', 'Railway Group D'."
+    ]
+  }
+}
